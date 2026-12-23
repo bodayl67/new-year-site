@@ -180,9 +180,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   startButton.addEventListener('click', function () {
-    // Нажатие «Начать» является пользовательским действием: запускаем музыку здесь.
-    startSong();
-    goTo(1);
+    // Нажатие «Начать» является пользовательским действием: запускаем музыку 
+    attemptAutoplay();
+   goTo(1);
   });
   document.querySelectorAll('[data-next]').forEach(button => {
     button.addEventListener('click', () => goTo(current + 1));
